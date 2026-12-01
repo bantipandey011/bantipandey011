@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Banti Pandey 👋
 
-<!--
-**bantipandey011/bantipandey011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Java Developer | B.Tech CSE Student
 
-Here are some ideas to get you started:
+I am a Computer Science Engineering student passionate about problem-solving, software development, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing B.Tech in Computer Science Engineering
+- 💻 Practicing Data Structures and Algorithms using Java
+- 🌱 Learning Java, OOP, DBMS, SQL and Web Development
+- 🚀 Working on **ExamGuard-AI**, an offline exam cheating detection project
+- 🎯 Focused on improving problem-solving and development skills
+
+### 🛠️ Technical Skills
+
+- **Languages:** Java, Python
+- **Core Concepts:** DSA, OOP, DBMS
+- **Tools:** Git, GitHub, VS Code
+- **Libraries:** Scikit-learn, Pandas
+
+### 🚀 Featured Projects
+
+**ExamGuard-AI**
+- Offline exam cheating detection system.
+- Working on answer similarity detection and other project modules.
+
+**LeetCode Solutions**
+- Java solutions to coding problems.
+- Regular DSA practice.
+
+**GeeksforGeeks Solutions**
+- Java solutions to GeeksforGeeks problems.
+
+### 💻 Coding Profiles
+
+- [LeetCode](https://leetcode.com/u/Bantipandey011/)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/profile/sonupandep5ak)
+- [GitHub](https://github.com/bantipandey011)
+
+### 📫 Connect With Me
+
+- GitHub: [bantipandey011](https://github.com/bantipandey011)
+
+---
+
+⭐ Thanks for visiting my profile!
