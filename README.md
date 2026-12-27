@@ -20,7 +20,7 @@ I am a Computer Science Engineering student passionate about problem-solving, so
 ### 🚀 Featured Projects
 
 **ExamGuard-AI**
-- Offline exam cheating detection system.
+- Online exam cheating detection system.
 - Working on answer similarity detection and other project modules.
 
 **LeetCode Solutions**
