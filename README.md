@@ -7,7 +7,7 @@ I am a Computer Science Engineering student passionate about problem-solving, so
 - 🎓 Pursuing B.Tech in Computer Science Engineering
 - 💻 Practicing Data Structures and Algorithms using Java
 - 🌱 Learning Java, OOP, DBMS, SQL and Web Development
-- 🚀 Working on **ExamGuard-AI**, an offline exam cheating detection project
+- 🚀 Working on **ExamGuard-AI**, an online exam cheating detection project
 - 🎯 Focused on improving problem-solving and development skills
 
 ### 🛠️ Technical Skills
